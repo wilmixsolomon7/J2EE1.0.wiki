@@ -9,5 +9,10 @@ J2EE1.0  is focused  on  cloud-computing    JAVA/J2ee  platform.
 J2ee1.0   Latest Technologies  are   IDollar,  ODollar,LIGHT,and  ,HIBER.
 
 
-note:  Here   we  use  java runtime  platform.
+Note:  Here   we  use  java runtime  platform.
 
+Note: Here  JAVA  is not  used  in  the   creation of   
+
+cloud  server  ;  JDollar  technology  is used.
+
+And  JAVA  is a  normal technology.
