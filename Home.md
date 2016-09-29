@@ -4,15 +4,12 @@ Welcome to the J2EE1.0 wiki!
 
 J2EE1.0   is  designed  by  wilmix jemin  j  at   year  2016.
 
-J2EE1.0  is focused  on  cloud-computing    JAVA/J2ee  platform.
+J2EE1.0  is focused  on  cloud-computing    JAVA3.0  platform.
 
 J2ee1.0   Latest Technologies  are   IDollar,  ODollar,LIGHT,and  ,HIBER.
 
 
-Note:  Here   we  use  java runtime  platform.
+Note:  Here   we  use  java3.0 runtime  platform.
 
-Note: Here  JAVA  is not  used  in  the   creation of   
+Note:  JDollar  technology  is used for  remoteserver   construction.
 
-cloud  server  ;  JDollar  technology  is used.
-
-And  JAVA  is a  normal technology.
