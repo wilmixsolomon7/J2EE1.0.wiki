@@ -11,7 +11,7 @@ J2ee1.0   Latest Technologies  are   IDollar,  ODollar,LIGHT,and  ,HIBER.
 
 Note:  Here   we  use  java3.0 runtime  platform.
 
-Note:  JDollar  technology  is used for  remoteserver   construction.
+Note:  WEB  technology  is used for  remoteserver   construction.
 
 ABOUT  JAVA3.0
 ===============
@@ -25,7 +25,7 @@ java  source   code  can be  easily   retrieved  by   JAD  decompiler.
 Features  of   JAVA3.0
 =======================
 
-a) behave  like  CDollar
+a) behave  like  WEB
 b)  focus   on cloud  computing.
 c)  have  Oplus,  Odollar,Idollar  framework   used  instead   
 of  struts  ,spring  ,hibernate,JSF,etc.
